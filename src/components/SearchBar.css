@@ -1,0 +1,28 @@
+/* src/components/SearchBar.css */
+
+/*
+  SearchBar Styling
+  ------------------
+  🟢 Matches project requirements:
+  - Simple clean input inside Navbar
+  - No color changes required
+  - Fixes focus border jump professionally
+*/
+
+.search-input {
+  padding: 10px 14px;
+  border-radius: 10px;
+
+  /* ✅ Keep border always (prevents layout shifting on focus) */
+  border: 2px solid transparent;
+
+  width: 220px;
+  font-size: 1rem;
+
+  outline: none;
+}
+
+/* ✅ Focus effect without changing design */
+.search-input:focus {
+  border-color: #f2c14f;
+}

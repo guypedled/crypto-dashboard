@@ -1,0 +1,136 @@
+/* src/components/CryptoCard.css */
+
+/*
+  CryptoCard Styling
+  ------------------
+  Matches the project design example:
+  - Small bordered card
+  - Coin icon + symbol + name
+  - Switch aligned right
+  - Yellow "MORE INFO" button
+*/
+
+.card {
+  width: 200px;
+  background: white;
+
+  border: 2px solid #f3d08a;
+  border-radius: 12px;
+
+  padding: 16px;
+  text-align: left;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Coin Icon */
+.coin-img {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 8px;
+}
+
+/* Symbol */
+.card h3 {
+  font-size: 1.1rem;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* Name */
+.card p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: gray;
+}
+
+/* Switch Row */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 46px;
+  height: 24px;
+  margin-top: 10px;
+}
+
+/* Hide checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider background */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #eee;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+/* Slider circle */
+.slider:before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+/* Checked state */
+.switch input:checked + .slider {
+  background-color: #f4b400;
+}
+
+.switch input:checked + .slider:before {
+  transform: translateX(22px);
+}
+
+/* More Info Button */
+.more-info {
+  margin-top: 14px;
+  width: 100%;
+
+  background: #f4b400;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  padding: 10px;
+  font-weight: bold;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.more-info:hover {
+  background: #d99a00;
+}
+
+/* 🟢 Smooth animated collapse (professional UI) */
+.info-wrapper {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.info-wrapper.open {
+  max-height: 250px;
+}

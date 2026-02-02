@@ -1,0 +1,33 @@
+/* src/pages/Favorites.css */
+
+/*
+  Favorites Page Styling
+  -----------------------
+  🟢 Matches Home page card layout
+*/
+
+.favorites-page {
+  padding: 40px;
+  text-align: center;
+}
+
+.favorites-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.favorites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+  gap: 25px;
+  justify-items: center;
+}
+
+/* Empty message */
+.favorites-empty {
+  padding: 60px;
+  text-align: center;
+  font-size: 1.4rem;
+  color: gray;
+}

@@ -1,0 +1,138 @@
+/* src/components/FavoritesDialog.css */
+
+/*
+  Favorites Dialog Styling
+  -------------------------
+  🟢 Full-screen popup modal exactly like project requirements
+*/
+
+/* Background Overlay */
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 99999;
+}
+
+/* Modal Box */
+.dialog-box {
+  width: 520px;
+  background: white;
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+
+  animation: popup 0.25s ease;
+}
+
+/* Title */
+.dialog-box h2 {
+  font-size: 30px; /* ✅ Bigger */
+  font-weight: 800; /* ✅ Bold */
+  margin-bottom: 15px;
+}
+
+/* Text */
+.dialog-text {
+  font-size: 18px; /* ✅ Bigger */
+  font-weight: 500; /* ✅ Slight bold */
+  color: #444;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Radio List */
+.dialog-radio-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  text-align: left;
+  margin: 0 auto;
+  max-width: 220px;
+}
+
+/* Each Radio Row */
+.radio-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 18px; /* ✅ Bigger */
+  font-weight: 600; /* ✅ Bold */
+  cursor: pointer;
+}
+
+/* Buttons Row */
+.dialog-actions {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+
+  margin-top: 30px;
+}
+
+/* Confirm Button (Blue) */
+.btn-confirm {
+  padding: 12px 28px; /* ✅ Bigger button */
+  border: none;
+  border-radius: 8px;
+
+  background: #2f80ed;
+  color: white;
+
+  font-size: 16px; /* ✅ Bigger text */
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Disabled Confirm */
+.btn-confirm:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+/* Hover Confirm */
+.btn-confirm:hover {
+  background: #1c63c7;
+}
+
+/* Close Button (Red) */
+.btn-close {
+  padding: 12px 28px; /* ✅ Bigger button */
+  border: none;
+  border-radius: 8px;
+
+  background: #eb5757;
+  color: white;
+
+  font-size: 16px; /* ✅ Bigger text */
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Hover Close */
+.btn-close:hover {
+  background: #c0392b;
+}
+
+/* Popup Animation */
+@keyframes popup {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

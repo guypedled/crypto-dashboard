@@ -1,0 +1,22 @@
+/* src/pages/Home.css */
+
+/*
+  Home Page Layout
+  ----------------
+  Displays cards in a clean grid like the example.
+*/
+
+.home-container {
+  padding: 40px;
+  text-align: center;
+}
+
+.coins-grid {
+  margin-top: 30px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+  gap: 24px;
+  justify-items: center;
+}

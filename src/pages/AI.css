@@ -1,0 +1,86 @@
+/* src/pages/AI.css */
+
+/*
+  AI Page Styling (Final Professional Layout)
+*/
+
+.ai-page {
+  padding: 60px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.ai-title {
+  font-size: 3.2rem;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+
+/* Radio Buttons */
+.ai-radio-list {
+  margin-top: 15px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.ai-radio-item {
+  font-size: 1.15rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Button */
+.ai-btn {
+  margin-top: 25px;
+  padding: 13px 26px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  background: #f4b400;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.ai-btn:hover {
+  background: #d99a00;
+}
+
+/* Loading */
+.ai-loading {
+  margin-top: 20px;
+  font-weight: bold;
+  color: gray;
+}
+
+/* Market Data Box */
+.ai-coin-box {
+  margin-top: 35px;
+  padding: 25px;
+  border-radius: 15px;
+  background: #fffdf5;
+  border: 2px solid #f4b400;
+  font-size: 1.1rem;
+}
+
+.ai-coin-box h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* Result Box */
+.ai-result {
+  margin-top: 35px;
+  padding: 25px;
+  border-radius: 15px;
+  background: #f9fafc;
+  border: 1px solid #ddd;
+}
+
+.ai-result pre {
+  font-size: 1.05rem;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,46 @@
+/*
+  Modal Overlay
+  -------------
+  Covers the entire screen only when the modal is open.
+*/
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: grid;
+  place-items: center;
+  z-index: 9999;
+}
+
+/*
+  Modal Content
+  -------------
+  The dialog box container.
+*/
+.modal-content {
+  width: min(520px, 92vw);
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.modal-title {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.modal-body {
+  margin-bottom: 16px;
+}
+
+.modal-close {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 0;
+  background: #111827;
+  color: #ffffff;
+  cursor: pointer;
+}

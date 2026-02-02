@@ -1,0 +1,50 @@
+/* src/components/HeroSection.css */
+
+/*
+  Hero Section Styling
+  --------------------
+  Requirements:
+  - Large banner image
+  - Parallax effect
+  - Text overlay centered
+*/
+
+.hero-section {
+  height: 320px;
+  width: 100%;
+
+  /* Bitcoin background image */
+  background-image: url("../assets/bitcoin-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Parallax effect */
+  background-attachment: fixed;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dark overlay for readability */
+.hero-content {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 40px 60px;
+  border-radius: 18px;
+  text-align: center;
+  color: white;
+  max-width: 700px;
+}
+
+/* Main title */
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+/* Subtitle */
+.hero-content p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+}

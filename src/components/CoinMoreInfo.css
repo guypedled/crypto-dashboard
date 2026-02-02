@@ -1,0 +1,65 @@
+/* src/components/CoinMoreInfo.css */
+
+/*
+  More Info Box Styling
+  ----------------------
+  🟢 Matches the example:
+  - Center box
+  - Prices inside
+  - Red CLOSE INFO button
+*/
+
+.more-info-box {
+  margin: 15px auto;
+  padding: 18px;
+  width: 180px;
+
+  background: #fffaf0;
+  border: 2px solid #f0c26a;
+  border-radius: 12px;
+
+  text-align: center;
+  font-size: 1rem;
+  font-weight: bold;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.more-info-box p {
+  margin: 6px 0;
+}
+
+/* CLOSE INFO button */
+.close-info-btn {
+  margin-top: 12px;
+  width: 100%;
+
+  padding: 9px;
+  border: none;
+  border-radius: 8px;
+
+  background: #8b2c1c;
+  color: white;
+
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.close-info-btn:hover {
+  background: #6d1f14;
+}
+
+/* Loading state */
+.loading {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: gray;
+}
+
+/* Error state */
+.error {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: red;
+}
