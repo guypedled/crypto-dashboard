@@ -1,17 +1,17 @@
 # 🪙 Cryptonite – Crypto Dashboard (React + TypeScript)
 
-Cryptonite is a cryptocurrency dashboard web application built with **React + TypeScript**.
+Cryptonite is a modern cryptocurrency dashboard built with React, TypeScript, Redux Toolkit, and real-time market APIs.
 
 The project demonstrates:
 - Real-time crypto data fetching
 - Redux state management
 - Favorites selection system
 - Live price chart reports
-- AI-based recommendations using ChatGPT API
+- AI-powered recommendations using OpenAI API
 
 ---
 
-## ✅ Features Implemented (Assignment Requirements)
+## ✨ Core Features
 
 ### Home Page
 - Displays top 100 cryptocurrencies from CoinGecko
@@ -91,3 +91,4 @@ Install all dependencies:
 npm install
 
 npm run dev
+```
